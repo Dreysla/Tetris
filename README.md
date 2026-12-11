@@ -4,7 +4,7 @@
 
 - **Programação:**
   - **Anthony Levi** ([@acubeone](https://github.com/acubeone))
-  - **Andrey Ariel** ([@dryariel](https://github.com/dreyariel))
+  - **Andrey Ariel** ([@dreyariel](https://github.com/dreyariel))
 - **Arte:**
   - **Emily Silva**
   - **Ana May**
